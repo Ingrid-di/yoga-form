@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Yoga Formulare</title>
+</head>
+<body>
+<main>
+    <section>
+    <form>
+<div class="card">
+    <fieldset>
+        <legend>Persönliche Angaben</legend>
+
+        <label for="firstName">Vorname:</label>
+        <input id="firstName" type="text" name="firstName" required>
+        
+        <label for="lastName">Nachname:</label>
+        <input id="lastName" type="text" name="lastName" required>
+
+        <label for="emailAddress">E-mail Adresse:</label>
+        <input id="emailAddress" type="email" name="email" required>
+
+        <label for="dateOfBirth">Geburtstag:</label>
+        <input id="dateOfBirth" type="date" name="dateOfBirth" required>
+
+        <label for="state">Bundesland:</label>
+        <input id="state" type="text" name="state" required>
+
+        <label for="city">Stadt:</label>
+        <input id="city" type="text" name="city" required>
+
+
+    <label for="country">Aus welchem Land kommen Sie?:</label>
+    <select id="country" name="country" required>
+    <option value="">-- Wahlen Sie --</option>
+
+    <option value="afghanistan">Afghanistan</option>
+    <option value="albania">Albanien</option>
+    <option value="algeria">Algerien</option>
+    <option value="andorra">Andorra</option>
+    <option value="angola">Angola</option>
+    <option value="antigua_and_barbuda">Antigua und Barbuda</option>
+    <option value="argentina">Argentinien</option>
+    <option value="armenia">Armenien</option>
+    <option value="australia">Australien</option>
+    <option value="austria">Österreich</option>
+    <option value="azerbaijan">Aserbaidschan</option>
+
+    <option value="bahamas">Bahamas</option>
+    <option value="bahrain">Bahrain</option>
+    <option value="bangladesh">Bangladesch</option>
+    <option value="barbados">Barbados</option>
+    <option value="belarus">Belarus</option>
+    <option value="belgium">Belgien</option>
+    <option value="belize">Belize</option>
+    <option value="benin">Benin</option>
+    <option value="bhutan">Bhutan</option>
+    <option value="bolivia">Bolivien</option>
+    <option value="bosnia_and_herzegovina">Bosnien und Herzegowina</option>
+    <option value="botswana">Botswana</option>
+    <option value="brazil">Brasilien</option>
+    <option value="brunei">Brunei</option>
+    <option value="bulgaria">Bulgarien</option>
+    <option value="burkina_faso">Burkina Faso</option>
+    <option value="burundi">Burundi</option>
+
+    <option value="cambodia">Kambodscha</option>
+    <option value="cameroon">Kamerun</option>
+    <option value="canada">Kanada</option>
+    <option value="cape_verde">Kap Verde</option>
+    <option value="central_african_republic">Zentralafrikanische Republik</option>
+    <option value="chad">Tschad</option>
+    <option value="chile">Chile</option>
+    <option value="china">China</option>
+    <option value="colombia">Kolumbien</option>
+    <option value="comoros">Komoren</option>
+    <option value="costa_rica">Costa Rica</option>
+    <option value="croatia">Kroatien</option>
+    <option value="cuba">Kuba</option>
+    <option value="cyprus">Zypern</option>
+    <option value="czech_republic">Tschechien</option>
+
+    <option value="denmark">Dänemark</option>
+    <option value="djibouti">Dschibuti</option>
+    <option value="dominica">Dominica</option>
+    <option value="dominican_republic">Dominikanische Republik</option>
+
+    <option value="ecuador">Ecuador</option>
+    <option value="egypt">Ägypten</option>
+    <option value="el_salvador">El Salvador</option>
+    <option value="equatorial_guinea">Äquatorialguinea</option>
+    <option value="eritrea">Eritrea</option>
+    <option value="estonia">Estland</option>
+    <option value="eswatini">Eswatini</option>
+    <option value="ethiopia">Äthiopien</option>
+
+    <option value="fiji">Fidschi</option>
+    <option value="finland">Finnland</option>
+    <option value="france">Frankreich</option>
+
+    <option value="gabon">Gabun</option>
+    <option value="gambia">Gambia</option>
+    <option value="georgia">Georgien</option>
+    <option value="germany">Deutschland</option>
+    <option value="ghana">Ghana</option>
+    <option value="greece">Griechenland</option>
+    <option value="grenada">Grenada</option>
+    <option value="guatemala">Guatemala</option>
+    <option value="guinea">Guinea</option>
+    <option value="guinea_bissau">Guinea-Bissau</option>
+    <option value="guyana">Guyana</option>
+
+    <option value="haiti">Haiti</option>
+    <option value="honduras">Honduras</option>
+    <option value="hungary">Ungarn</option>
+
+    <option value="iceland">Island</option>
+    <option value="india">Indien</option>
+    <option value="indonesia">Indonesien</option>
+    <option value="iran">Iran</option>
+    <option value="iraq">Irak</option>
+    <option value="ireland">Irland</option>
+    <option value="israel">Israel</option>
+    <option value="italy">Italien</option>
+
+    <option value="jamaica">Jamaika</option>
+    <option value="japan">Japan</option>
+    <option value="jordan">Jordanien</option>
+
+    <option value="kazakhstan">Kasachstan</option>
+    <option value="kenya">Kenia</option>
+    <option value="kiribati">Kiribati</option>
+    <option value="kuwait">Kuwait</option>
+    <option value="kyrgyzstan">Kirgisistan</option>
+
+    <option value="laos">Laos</option>
+    <option value="latvia">Lettland</option>
+    <option value="lebanon">Libanon</option>
+    <option value="lesotho">Lesotho</option>
+    <option value="liberia">Liberia</option>
+    <option value="libya">Libyen</option>
+    <option value="liechtenstein">Liechtenstein</option>
+    <option value="lithuania">Litauen</option>
+    <option value="luxembourg">Luxemburg</option>
+
+    <option value="madagascar">Madagaskar</option>
+    <option value="malawi">Malawi</option>
+    <option value="malaysia">Malaysia</option>
+    <option value="maldives">Malediven</option>
+    <option value="mali">Mali</option>
+    <option value="malta">Malta</option>
+    <option value="mexico">Mexiko</option>
+    <option value="moldova">Moldau</option>
+    <option value="monaco">Monaco</option>
+    <option value="mongolia">Mongolei</option>
+    <option value="montenegro">Montenegro</option>
+    <option value="morocco">Marokko</option>
+    <option value="mozambique">Mosambik</option>
+    <option value="myanmar">Myanmar</option>
+
+    <option value="namibia">Namibia</option>
+    <option value="nepal">Nepal</option>
+    <option value="netherlands">Niederlande</option>
+    <option value="new_zealand">Neuseeland</option>
+    <option value="nicaragua">Nicaragua</option>
+    <option value="niger">Niger</option>
+    <option value="nigeria">Nigeria</option>
+    <option value="north_korea">Nordkorea</option>
+    <option value="north_macedonia">Nordmazedonien</option>
+    <option value="norway">Norwegen</option>
+
+    <option value="oman">Oman</option>
+
+    <option value="pakistan">Pakistan</option>
+    <option value="panama">Panama</option>
+    <option value="paraguay">Paraguay</option>
+    <option value="peru">Peru</option>
+    <option value="philippines">Philippinen</option>
+    <option value="poland">Polen</option>
+    <option value="portugal">Portugal</option>
+
+    <option value="qatar">Katar</option>
+
+    <option value="romania">Rumänien</option>
+    <option value="russia">Russland</option>
+    <option value="rwanda">Ruanda</option>
+
+    <option value="saudi_arabia">Saudi-Arabien</option>
+    <option value="senegal">Senegal</option>
+    <option value="serbia">Serbien</option>
+    <option value="singapore">Singapur</option>
+    <option value="slovakia">Slowakei</option>
+    <option value="slovenia">Slowenien</option>
+    <option value="south_africa">Südafrika</option>
+    <option value="south_korea">Südkorea</option>
+    <option value="spain">Spanien</option>
+    <option value="sweden">Schweden</option>
+    <option value="switzerland">Schweiz</option>
+
+    <option value="thailand">Thailand</option>
+    <option value="tunisia">Tunesien</option>
+    <option value="turkey">Türkei</option>
+
+    <option value="ukraine">Ukraine</option>
+    <option value="united_arab_emirates">Vereinigte Arabische Emirate</option>
+    <option value="united_kingdom">Vereinigtes Königreich</option>
+    <option value="united_states">Vereinigte Staaten</option>
+    <option value="uruguay">Uruguay</option>
+
+    <option value="venezuela">Venezuela</option>
+    <option value="vietnam">Vietnam</option>
+
+    <option value="zambia">Sambia</option>
+    <option value="zimbabwe">Simbabwe</option>
+
+  </select>
+
+
+
+
+
+ </fieldset>
+ </div>
+
+ <div class="card">
+ <fieldset>
+    <legend>Wellness-Profil</legend>
+
+    <p>Hauptinteresse:</p>
+
+    <ul class="checkbox-list">
+
+        <li><label><input type="checkbox" name="mainInterest[]" value="yoga"> Yoga</label></li>
+        <li><label><input type="checkbox" name="mainInterest[]" value="meditation"> Meditation</label></li>
+        <li><label><input type="checkbox" name="mainInterest[]" value="mindfulness"> Achtsamkeit</label></li>
+        <li><label><input type="checkbox" name="mainInterest[]" value="stressManagement"> Stressbewältigung</label></li>
+        <li><label><input type="checkbox" name="mainInterest[]" value="physicalFitness"> Körperliche Fitness</label></li>
+    </ul>
+
+    <p>Erfahrungsniveau</p>
+
+    <ul class="radio">
+        <li><label><input type="radio" name="experienceLevel" value="beginner"required> Anfänger/in</label></li>
+        <li><label><input type="radio" name="experienceLevel" value="intermediate"> Mittelstufe</label></li>
+        <li><label><input type="radio" name="experienceLevel" value="advanced"> Fortgeschritten</label></li>    
+    </ul>
+
+    <p>Aktuelle Ziele:</p>
+
+
+  <textarea
+    id="current_goals"
+    name="current_goals"
+    rows="5"
+    placeholder="Schreiben Sie hier Ihre Ziele…..."
+  ></textarea>
+
+ </fieldset>
+ </div>
+
+ <div class="card">
+ <fieldset>
+    <legend>Verfügbarkeit</legend>
+
+    <p>Bevorzugter Wochentag:</p>
+
+    <ul>
+        <li><label><input type="checkbox" name="preferredDay[]" value="monday"> Montag</label></li>
+        <li><label><input type="checkbox" name="preferredDay[]" value="tuesday"> Dienstag</label></li>
+        <li><label><input type="checkbox" name="preferredDay[]" value="widnesday"> Mittwoch</label></li>
+        <li><label><input type="checkbox" name="preferredDay[]" value="thuersday"> Donnerstag</label></li>
+        <li><label><input type="checkbox" name="preferredDay[]" value="friday"> Freitag</label></li>
+        <li><label><input type="checkbox" name="preferredDay[]" value="saturday"> Samstag</label></li>
+    </ul>
+
+    <p>Bevorzugte Uhrzeit</p>
+
+    <ul>
+        <li><label><input type="checkbox" name="preferredTime[]" value="8-9">8:00-9:00 </label></li>
+        <li><label><input type="checkbox" name="preferredTime[]" value="10-11">10:00-11:00 </label></li>
+        <li><label><input type="checkbox" name="preferredTime[]" value="13-14">13:00-14:00 </label></li>
+        <li><label><input type="checkbox" name="preferredTime[]" value="15-16">15:00-16:00 </label></li>
+        <li><label><input type="checkbox" name="preferredTime[]" value="17-18">17:00-18:00 </label></li>
+    </ul>
+
+    <p>Teilnahmeform</p>
+
+    <ul>
+        <li><label><input type="radio" name="participationType" value="inPerson">Präsenz</label></li>
+        <li><label><input type="radio" name="participationType" value="online">Online</label></li>        
+    </ul>
+
+ </fieldset>
+ </div>
+
+<div class="card">
+ <fieldset>
+   <legend>Kommentare</legend>
+   <p>Unser Team wird Sie bald kontaktieren. Möchten Sie uns etwas mitteilen oder haben Sie Fragen?</p>
+   <textarea
+    id="comments"
+    name="comments"
+    rows="5"
+    placeholder="Schreiben Sie hier Ihre Kommentare oder Fragen…"
+  ></textarea>
+
+ </fieldset>
+ </div>
+
+<button type="submit">Absenden</button>
+
+</form>
+</section>
+</main>
+
+
+
+
+
+</body>
+</html>

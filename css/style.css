@@ -1,0 +1,115 @@
+body {
+    font-family: Arial, sans-serif;   
+    background-color: #FFFAFA;
+    color: #2F4F4F;
+    margin: 0;
+
+
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    padding: 40px 16px;
+}
+
+form {
+    width: 100%;
+    max-width: 720px;
+}
+
+
+legend {
+    color: #BA55D3;
+    padding: 0 8px;
+    font-weight: bold;
+
+
+
+}
+
+p {
+   color: #BA55D3; 
+   font-weight: 600;
+   margin-top: 16px;
+}
+
+button {
+    background-color: #BA55D3;
+    color: #FFFAFA;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;            
+    font-size: 16px;
+    padding: 12px;
+
+}
+
+button:hover {
+    background-color: #9370DB; 
+    color: #FFFFFF;             
+    border-color: #4B0082; 
+}
+
+fieldset{
+    padding: 20px;
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid #DDD;
+
+}
+
+.card {
+    border-radius: 12px;
+    background-color: ;
+}
+
+input, select,textarea {
+    padding: 8px 10px;
+    border: 1px solid #CCC;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #BA55D3;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+.checkbox-list label,
+.radio label {
+    font-weight: normal;
+}
+
+
+
+
+.card {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 4px;
+    font-weight: 600;
+}
+
+    
+
